@@ -1,0 +1,40 @@
+# site.data.gallery-faunaPH
+# ink illustrations, faunaPH
+
+- name: Project Info
+  category: cover
+  collection:
+  link: /assets/proj/faunaPH/INFO.png
+  img: /assets/proj/faunaPH/INFO.png
+
+- name: Asian Small-clawed Otter
+  category: card
+  collection: batch001
+  galleryFilter: mammals
+  link: /assets/proj/faunaPH/faunaPH-OTTER.png
+  img: /assets/proj/faunaPH/faunaPH-OTTER.png
+- name: Palawan Forest Turtle
+  category: card
+  collection: batch001
+  galleryFilter: reptiles
+  link: /assets/proj/faunaPH/faunaPH-TURTLE.png
+  img: /assets/proj/faunaPH/faunaPH-TURTLE.png
+- name: Hawksbill Sea Turtle
+  category: card
+  collection: batch001
+  galleryFilter: reptiles
+  link: /assets/proj/faunaPH/faunaPH-TURTLE2.png
+  img: /assets/proj/faunaPH/faunaPH-TURTLE2.png
+- name: Yam Hawk Moth
+  category: card
+  collection: batch001
+  galleryFilter: insects
+  link: /assets/proj/faunaPH/faunaPH-MOTH.png
+  img: /assets/proj/faunaPH/faunaPH-MOTH.png
+- name: Philippine Native
+  category: card
+  collection: batch001
+  galleryFilter: mammals
+  link: /assets/proj/faunaPH/faunaPH-CATTLE.png
+  img: /assets/proj/faunaPH/faunaPH-CATTLE.png
+- name: Palawan Forest Turtle

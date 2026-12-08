@@ -31,7 +31,7 @@ title:
             <a href="/sunmoon" class="btn btnabout my-2"><i class="bi bi-info-circle-fill"></i>&nbsp; about</a>
             <a href="https://ko-fi.com/s/17413c2041" class="btn btn2 my-2" role="button"><i class="bi bi-bag"></i>&nbsp; e-book</a>
           </h2>
-          <p><span class="textaccent2"><i>(excerpt)</i> A comic book retelling of the Philippine folktale, "The Sun and the Moon". Developed with the aid of the <i><span class="txtColoAccent2">Philippine Animation, Comics and Game Development grants program</span></i>. Winner of the <i><span class="txtColoAccent2">Best Young Adult Comic</span></i> category at the <a href="https://themonsoonawards.com/">2026 Monsoon Awards</a>. Released July 2025.</span></p>
+          <p><span class="textaccent2"><i>(excerpt)</i> A comic book retelling of the Philippine folktale, "The Sun and the Moon". Developed with the aid of a grants program from the <i><span class="txtColoAccent2">Cultural Center of the Philippines</span></i>. Winner of the <i><span class="txtColoAccent2">Best Young Adult Comic</span></i> category at the <a href="https://themonsoonawards.com/">2026 Monsoon Awards</a>. Released July 2025.</span></p>
         </div>
 
       </div>
@@ -118,3 +118,13 @@ title:
   </div> <!-- end container -->
 </section>
 
+
+<!-- ======= Updates container =======  -->
+<!-- Gets latest comic post from blog -->
+{% assign latestcomic = site.posts | where:"categories", "comic therapy" | first %}
+
+<!-- Gets a random, non-comics post from blog -->
+{% assign randomfeaturedpost = site.posts | where_exp:"item", "item.comics == 0" | sample %}
+
+<!-- Updates Columns - mini featured projects -->
+{% include updates-index.html %}

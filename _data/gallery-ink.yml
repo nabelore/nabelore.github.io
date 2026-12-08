@@ -218,12 +218,12 @@
 
 - name: Full Cover
   category: book
-  collection:
+  collection: linesmitheri
   link: /assets/proj/linesmitheri/cover-spread.jpg
   img: /assets/proj/linesmitheri/cover-spread.jpg
 - name: Horizontal Spread
   category: book
-  collection:
+  collection: linesmitheri
   link: /assets/proj/linesmitheri/4-5.jpg
   img: /assets/proj/linesmitheri/4-5.jpg
 - name: Vertical Spread
@@ -234,26 +234,26 @@
 
 - name: 
   category: book
-  collection: photos
+  collection: photos, linesmitheri
   link: /assets/proj/linesmitheri/linesmitheri_book-01.jpg
   img: /assets/proj/linesmitheri/linesmitheri_book-01.jpg
 - name: 
   category: book
-  collection: photos
+  collection: photos. linesmitheri
   link: /assets/proj/linesmitheri/linesmitheri_book-02.jpg
   img: /assets/proj/linesmitheri/linesmitheri_book-02.jpg
 - name: 
   category: book
-  collection: photos
+  collection: photos, linesmitheri
   link: /assets/proj/linesmitheri/linesmitheri_book-03.jpg
   img: /assets/proj/linesmitheri/linesmitheri_book-03.jpg
 - name: 
   category: book
-  collection: photos
+  collection: photos, linesmitheri
   link: /assets/proj/linesmitheri/linesmitheri_book-04.jpg
   img: /assets/proj/linesmitheri/linesmitheri_book-04.jpg
 - name: 
   category: book
-  collection: photos
+  collection: photos, linesmitheri
   link: /assets/proj/linesmitheri/linesmitheri_book-05.jpg
   img: /assets/proj/linesmitheri/linesmitheri_book-05.jpg

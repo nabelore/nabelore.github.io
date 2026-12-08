@@ -25,7 +25,8 @@
         <li>black & white with halftones</li>
       </ul>
     </div>
- 
+  logline: >
+    Award-winning comic book retelling of <i>The Sun and the Moon</i>, a Philippine folktale.
   img: /assets/proj/sunmoon/concept art.jpg
   featured: 0
 
@@ -49,6 +50,8 @@
       <li>black & white, with halftones</li></ul>
       </i>
     </div>
+  logline: >
+    Bite-sized journal comics.
   img: assets/proj/comictherapy/cover.jpg
   featured: 1
   
@@ -62,16 +65,20 @@
   desc: >
     <blockquote>Mob approaches Mezato with a little request.</blockquote>
     <p>A <i>Mob Psycho 100</i> fancomic, created for the Broccoli Bomb fanzine.</p>
-    <p>Manga-style, traditionally inked, finished in Clipstudio Paint. Limited print release.</p>
+    <p>Manga-style, traditionally inked, finished in Clipstudio Paint.</p> 
+    <p>Free to read online forever. Limited print release as part of the anthology and as a solo book. Solo book is self-printed.</p>
     <div class="projectBit p-3">
       <i><h3>Details</h3></i> 
       <ul class="mb-0">
         <li>Rating: G / General Audiences</li>
+        <li>Genre: gen / no ship, slice-of-life</li>
         <li>10 pages</li>
         <li>A5</li>
         <li>black & white, with halftones</li>
       </ul>
     </div>
+  logline: >
+    A 10-page <i>Mob Psycho 100</i> fancomic. (gen, slice-of-life)
   img: /assets/proj/camshy/cover.jpg
   featured: 0
 
@@ -83,7 +90,9 @@
   link2: /assets/html/oops.html
   link3:
   desc: >
-    <p>A short a sequential illustration sample. A client provided the script, which called for no dialogue and broke the scenario down into 6 images. I was given free reign to design the characters, background and objects. I also decided to try out a limited color palette to help emphasize certain points of the script.</p>
+    <p>A short sequential illustration sample. A client provided the script, which called for no dialogue and broke the scenario down into 6 images. I was given free reign to design the characters, background and objects. I also decided to try out a limited color palette to help emphasize certain points of the script.</p>
+  logline: >
+    A short sequential illustration sample.
   img: /assets/proj/oops/cover.jpg
   featured: 0
 
@@ -97,14 +106,17 @@
   desc: >
     <p>Collection of my hourly comics, which are comics drawn for every hour that you're awake.</p>
     <p>Includes comics drawn for <i>Hourly Comic Day</i>, a yearly art challenge that takes place on Feb 1st.</p>
+  logline: >
+    A collection of hourly comics (aka comics drawn for every hour that you're awake).
   img: /assets/proj/comictherapy/hourlies_cover.jpg
   featured: 0
 
 - name: Linesmitheri
   status: complete
   category: 
-    - illustration
     - zine
+    - pen & ink
+    - illustration
   category2: personal
   link: /linesmitheri
   link2: /assets/html/linesmitheri.html
@@ -120,6 +132,8 @@
         <li>black & white, with ink wash</li>
       </ul>
     </div>
+  logline: >
+    Pen & ink landscape illustrations.
   img: /assets/proj/linesmitheri/cover.jpg
   actiontxt: View Illustrations
   actionlink: /ink#ink2019
@@ -148,6 +162,8 @@
     <h4>Press</h4>
     <a href=https://newsinfo.inquirer.net/1371354/new-books-introduce-kids-to-native-ph-trees>Inquirer | New books introduce kids to native PH trees</a>
     <hr>   
+  logline: >
+    Childrens book illustrations for a story about the dita tree.
   img: /assets/proj/dita/cover.jpg
   featured: 1
 
@@ -170,6 +186,8 @@
         <li>full color, digital render</li>
       </ul>
     </div>
+  logline: >
+    Biographical comics about the Sisters of Notre Dame de Sion and their missionary work in the Philippines.
   img: /assets/proj/magbunyi/cover.jpg
   featured: 1
 
@@ -181,9 +199,27 @@
   link2: /assets/html/ifm.html
   link3:
   desc: >
-    <p>Comic collaborations with <a href="https://www.islandfishermanmagazine.com/">Island Fisherman Magazine</a>. I designed the main character (IFM guy) and handled the art for these gag-style comic strips aimed towards people with a fishy sense of humor.</p>
+    <p>Comic strip commisssions for <a href="https://www.islandfishermanmagazine.com/">Island Fisherman Magazine</a>. I designed the main character (IFM guy) and handled the art for these gag-style comic strips aimed towards people with a fishy sense of humor.</p>
     <p>For the comics: the client provides a rough description, dialogue and reference images of what they want to see, I provide an initial sketch and adjust based on feedback.</p>
     <p>Sketched and cleaned up in Clipstudio Paint, converted to vector, and then colored in Affinity Designer.</p>
+  logline: >
+    Comic strip commissions for <a href="https://www.islandfishermanmagazine.com/">Island Fisherman Magazine</a>
   img: /assets/proj/ifm/cover.jpg
   featured: 1
 
+- name: Fauna Filipinana
+  status: ongoing
+  category: 
+    - illustration
+    - pen & ink
+  category2: personal
+  link: /faunaph
+  link2: /assets/html/faunafilipinana.html
+  link3: 
+  desc: >
+    <p>Hand-drawn pen & ink illustrations of Philippine wildlife. An ongoing personal project that aims to capture as many members of the Philippines' incredible biodiversity as possible.</p>
+    <p>These illustrations are printed on 2.5x3.5" cards, with trivia on the reverse side.</p>
+  logline: >
+    Hand-drawn pen & ink illustrations of Philippine wildlife.
+  img: /assets/proj/faunaPH/cover.jpg
+  featured: 1

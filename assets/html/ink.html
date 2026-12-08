@@ -19,6 +19,15 @@ keywords: artstyle
 {% endif %}
 {% endfor %}
 
+<div class="container text-center pb-0">
+  <p class="">Hand-drawn illustrations created with ink.</p>
+  <p class="m-0">Related Projects: 
+  	<p class="m-0"><a href="/linesmitheri">Linesmitheri</a> (art zine of illustrated environments)</p>
+  	<p class="m-0"><a href="/faunafilipinana">Fauna Filipinana</a> (illustrated trivia cards of Philippine wildlife).</p>
+</div>
+
+
+<div class="text-center py-5 mb-0" id="gallery"><h2>Gallery</h2></div>
 {% include gallery1.html %}
 	{% for item in site.data.gallery-ink %}
 	{% if item.category == 2019 or item.category == 2020 or item.category == 2023 %}
@@ -27,3 +36,6 @@ keywords: artstyle
 	{% endif %}
 	{% endfor %}
 {% include gallery3.html %}
+
+
+

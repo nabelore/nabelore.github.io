@@ -34,17 +34,17 @@
           <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 navbar-proj">
               {% for item in site.data.nav-proj %}
               {% if item.link != `` %}
-              {% if item.category == "comics" %}
+              {% if item.category == "comics" or item.category == "fancomic" %}
               <li><a href="{{ item.link }}" {% if page.url == item.link %}class="current"{% endif %}>{{ item.name }}</a></li>
               {% endif %}
               {% endif %}
               {% endfor %}
           </ul>
-          <h5 class="offcanvas-title py-3" id="">Sequential Art</h5>
+          <h5 class="offcanvas-title py-3" id="">Sequential</h5>
           <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 navbar-proj">
               {% for item in site.data.nav-proj %}
               {% if item.link != `` %}
-              {% if item.category != "comics" %}
+              {% if item.category == "sequential art" or item.category == "kidlit" %}
               {% unless item.category contains "illustration" %}
               <li><a href="{{ item.link }}" {% if page.url == item.link %}class="current"{% endif %}>{{ item.name }}</a></li>
               {% endunless %}
@@ -56,29 +56,32 @@
           <h5 class="offcanvas-title py-3" id="">Other Work</h5>
           <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 navbar-proj">
 
+              {% for item in site.data.nav-proj %}
+              {% if item.link != `` %}
+              {% if item.category contains "illustration" or item.category contains "pen & ink" or item.category contains "zine" %}
+              <li><a href="{{ item.link }}" {% if page.url == item.link %}class="current"{% endif %}>{{ item.name }}</a></li>
+              {% endif %}
+              {% endif %}
+              {% endfor %}
+
+              <hr>
+
               {% for item in site.data.nav-artStyles %}
               {% if item.category contains "directory" %}
               <li><a href="{{ item.link }}" {% if page.url == item.link %}class="current"{% endif %}>{{ item.name }}</a></li>
               {% endif %}
               {% endfor %}
               
-              <hr>
+              <!-- 
+              <hr> 
 
               {% for item in site.data.nav-artStyles %}
               {% if item.category != "directory" %}
               <li><a href="{{ item.link }}" {% if page.url == item.link %}class="current"{% endif %}>{{ item.name }}</a></li>
               {% endif %}
               {% endfor %}
-
-              <hr>
-
-              {% for item in site.data.nav-proj %}
-              {% if item.link != `` %}
-              {% if item.category contains "illustration" %}
-              <li><a href="{{ item.link }}" {% if page.url == item.link %}class="current"{% endif %}>{{ item.name }}</a></li>
-              {% endif %}
-              {% endif %}
-              {% endfor %}
+              -->
+              
           </ul>
         </div>
         <!-- mobile nav end -->
@@ -97,7 +100,7 @@
               <ul class="dropdown-menu dropdown-menu-end text-end" aria-labelledby="navbarScrollingDropdown">
                 {% for item in site.data.nav-proj %}
                 {% if item.link != `` %}
-                {% if item.category == "comics" %}
+                {% if item.category == "comics" or item.category == "fancomic" %}
                 <li><a href="{{ item.link }}" class="{% if page.url == item.link %}current {% endif %}dropdown-item">{{ item.name }}</a></li>
                 {% endif %}
                 {% endif %}
@@ -107,12 +110,12 @@
 
         <li class="nav-item dropdown">
               <a class="dropdown-toggle nav-link dropdown-item" href="#" id="navbarScrollingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                Sequential Art
+                Sequential
               </a>
               <ul class="dropdown-menu dropdown-menu-end text-end" aria-labelledby="navbarScrollingDropdown">
                 {% for item in site.data.nav-proj %}
                 {% if item.link != `` %}
-                {% if item.category != "comics" %}
+                {% if item.category == "sequential art" or item.category == "kidlit" %}
                 {% unless item.category contains "illustration" %}
                 <li><a href="{{ item.link }}" class="{% if page.url == item.link %}current {% endif %}dropdown-item">{{ item.name }}</a></li>
                 {% endunless %}
@@ -127,6 +130,24 @@
                 Other Work
               </a>
               <ul class="dropdown-menu dropdown-menu-end text-end" aria-labelledby="navbarScrollingDropdown">
+                {% for item in site.data.nav-proj %}
+                {% if item.link != `` %}
+                {% if item.category contains "illustration" or item.category contains "pen & ink" or item.category contains "zine" %}
+                <li><a href="{{ item.link }}" class="{% if page.url == item.link %}current {% endif %}dropdown-item">{{ item.name }}</a></li>
+                {% endif %}
+                {% endif %}
+                {% endfor %}
+
+                <hr>
+
+                <!-- 
+                {% for item in site.data.nav-artStyles %}
+                {% if item.category != "directory" %}
+                <li><a href="{{ item.link }}" class="{% if page.url == item.link %}current {% endif %}dropdown-item">{{ item.name }}</a></li>
+                {% endif %}
+                {% endfor %}
+                
+                <hr>-->
 
                 {% for item in site.data.nav-artStyles %}
                 {% if item.category contains "directory" %}
@@ -134,23 +155,6 @@
                 {% endif %}
                 {% endfor %}
 
-                <hr>
-
-                {% for item in site.data.nav-artStyles %}
-                {% if item.category != "directory" %}
-                <li><a href="{{ item.link }}" class="{% if page.url == item.link %}current {% endif %}dropdown-item">{{ item.name }}</a></li>
-                {% endif %}
-                {% endfor %}
-
-                <hr>
-
-                {% for item in site.data.nav-proj %}
-                {% if item.link != `` %}
-                {% if item.category contains "illustration" %}
-                <li><a href="{{ item.link }}" class="{% if page.url == item.link %}current {% endif %}dropdown-item">{{ item.name }}</a></li>
-                {% endif %}
-                {% endif %}
-                {% endfor %}
               </ul>
           </li>
 
